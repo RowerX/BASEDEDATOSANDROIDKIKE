@@ -11,16 +11,21 @@
     <EditText
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:enabled="false"
         android:layout_marginTop="50dp"
         android:id="@+id/ecodigo"
         />
     <EditText
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:enabled="false"
+        android:layout_marginTop="50dp"
         android:id="@+id/edescripcion"/>
     <EditText
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:enabled="false"
+        android:layout_marginTop="50dp"
         android:id="@+id/eprecio"/>
 
     <LinearLayout

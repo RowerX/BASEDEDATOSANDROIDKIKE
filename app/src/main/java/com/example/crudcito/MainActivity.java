@@ -82,5 +82,6 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
                     Toast.makeText(this, "registro agregado", Toast.LENGTH_SHORT).show();
 
                 }
+
     }
 }
